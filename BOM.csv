@@ -1,3 +1,4 @@
-﻿Part No.,Part Name,Quantity,Material,Manufacturing Method,Notes
-1,Pen holder,1,Not specified,3D print intended,Pen holder with the drawrs space with the left side book holder right side sticky note holder 
-2,4 Drawrs for Part 1,1,Not specified,3D print intended,Drawrs —
+﻿Part No.,Description,Source CAD,Quantity,Print sections,Printable STL files,Material assumption,Process,Estimated filament (g),Estimated time (h),Material cost low (INR),Material cost high (INR),Notes
+1,Pen stand body (fused STEP solid),Part Studio 1 (1).step; pen_stand.x_t,1,4,Pen_stand_section_Q1.stl; Pen_stand_section_Q2.stl; Pen_stand_section_Q3.stl; Pen_stand_section_Q4.stl,"PLA, 1.75 mm",FDM,1829.0,146.46,1735.73,2778.26,Four flush-cut sections; glue seams after printing. Source STEP contains one fused solid.
+Assembly,Cyanoacrylate or epoxy adhesive,Off-the-shelf,As needed,0,,N/A,Assembly,0,0,,,Optional adhesive for section seams; cost not included.
+TOTAL,Complete pen stand,Part Studio 1 (1).step,1,4,All files in print-parts/,"PLA, 1.75 mm",FDM,1829.0,146.46,1735.73,2778.26,Sequential print-time sum; material-only estimate.
